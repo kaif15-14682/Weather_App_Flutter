@@ -1,16 +1,23 @@
-# weatherapp
+# Weather App (Flutter)
 
-A new Flutter project.
+Current weather and a short forecast for any city, from the OpenWeatherMap API through the `weather` package. It opens on Dhaka.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Search for any city by name
+- Current temperature, conditions and icon
+- Max and min temperature, wind and humidity, with a button to share them
+- A scrolling strip of upcoming forecast steps
 
-A few resources to get you started if this is your first Flutter project:
+## Built with
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter and Dart, with weather, intl, font_awesome_flutter and share.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run it
+
+```bash
+flutter pub get
+flutter run --dart-define=OPENWEATHER_API_KEY=your_key
+```
+
+The app needs a free OpenWeatherMap API key. Pass it in at run time, as above, so it never gets committed.
