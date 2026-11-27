@@ -1,0 +1,7 @@
+# Flutter generates the platform folders; marking them vendored keeps the language bar on the app's own code (Dart)
+android/** linguist-vendored
+ios/** linguist-vendored
+linux/** linguist-vendored
+macos/** linguist-vendored
+windows/** linguist-vendored
+web/** linguist-vendored
